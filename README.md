@@ -6,22 +6,22 @@ With Terraform, you can **consistently** create, update, and manage infrastructu
 
 ### Key Benefits:
 
-* **Consistency**: Infrastructure definitions are stored as code and reproducible.
-* **Reusability**: Code can be modularized and shared.
-* **Versioning**: Configurations can be tracked in Git like application code.
-* **Automation**: Eliminates manual steps in infrastructure provisioning.
+- **Consistency**: Infrastructure definitions are stored as code and reproducible.
+- **Reusability**: Code can be modularized and shared.
+- **Versioning**: Configurations can be tracked in Git like application code.
+- **Automation**: Eliminates manual steps in infrastructure provisioning.
 
 ---
 
 ## 📑 Table of Contents
 
-* [Core Concepts](#-core-concepts)
-* [Basic Workflow (The Terraform Lifecycle)](#-basic-workflow-the-terraform-lifecycle)
-* [Essential Terraform Commands (In-Depth)](#-essential-terraform-commands-in-depth)
-* [Other Useful Commands (Quick Reference)](#-other-useful-commands-quick-reference)
-* [Example Configuration](#-example-configuration)
-* [Best Practices](#-best-practices)
-* [Resources](#-resources)
+- [Core Concepts](#-core-concepts)
+- [Basic Workflow (The Terraform Lifecycle)](#-basic-workflow-the-terraform-lifecycle)
+- [Essential Terraform Commands (In-Depth)](#-essential-terraform-commands-in-depth)
+- [Other Useful Commands (Quick Reference)](#-other-useful-commands-quick-reference)
+- [Example Configuration](#-example-configuration)
+- [Best Practices](#-best-practices)
+- [Resources](#-resources)
 
 ---
 
@@ -29,17 +29,17 @@ With Terraform, you can **consistently** create, update, and manage infrastructu
 
 ### Infrastructure as Code (IaC)
 
-* Infrastructure is managed with **code** instead of manual clicks in a console.
-* Makes deployments **repeatable, scalable, and version-controlled**.
+- Infrastructure is managed with **code** instead of manual clicks in a console.
+- Makes deployments **repeatable, scalable, and version-controlled**.
 
 ### Declarative vs. Imperative
 
-* **Declarative (Terraform)**: Define the desired end state → Terraform figures out how to achieve it.
-* **Imperative (Scripts)**: Explicitly list step-by-step instructions.
+- **Declarative (Terraform)**: Define the desired end state → Terraform figures out how to achieve it.
+- **Imperative (Scripts)**: Explicitly list step-by-step instructions.
 
 ### Providers
 
-* Plugins that let Terraform communicate with APIs (AWS, Azure, GCP, Docker, etc.).
+- Plugins that let Terraform communicate with APIs (AWS, Azure, GCP, Docker, etc.).
 
 **Example:**
 
@@ -51,8 +51,8 @@ provider "aws" {
 
 ### Resources
 
-* The building blocks of Terraform.
-* Each resource represents an infrastructure object (EC2 instance, S3 bucket, etc.).
+- The building blocks of Terraform.
+- Each resource represents an infrastructure object (EC2 instance, S3 bucket, etc.).
 
 **Example:**
 
@@ -65,14 +65,14 @@ resource "aws_s3_bucket" "example" {
 
 ### State (`terraform.tfstate`)
 
-* Stores the mapping between configuration and real-world resources.
-* Must be **secured** (never commit to Git).
-* Use **remote backends** (e.g., AWS S3 + DynamoDB) for collaboration.
+- Stores the mapping between configuration and real-world resources.
+- Must be **secured** (never commit to Git).
+- Use **remote backends** (e.g., AWS S3 + DynamoDB) for collaboration.
 
 ### Modules
 
-* Containers for multiple resources grouped together.
-* Promote **reuse and modularity**.
+- Containers for multiple resources grouped together.
+- Promote **reuse and modularity**.
 
 ---
 
@@ -257,19 +257,18 @@ resource "aws_s3_bucket" "example" {
 
 ## ✅ Best Practices
 
-* **Version Control**: Track `.tf` files in Git.
-* **Secure State**: Use remote backends, not local files.
-* **Use Variables**: Avoid hardcoding secrets. Use `terraform.tfvars` or secret managers.
-* **Modularize**: Break configurations into reusable modules.
-* **Policy as Code**: Use tools like **Sentinel** or **OPA** for compliance checks.
+- **Version Control**: Track `.tf` files in Git.
+- **Secure State**: Use remote backends, not local files.
+- **Use Variables**: Avoid hardcoding secrets. Use `terraform.tfvars` or secret managers.
+- **Modularize**: Break configurations into reusable modules.
+- **Policy as Code**: Use tools like **Sentinel** or **OPA** for compliance checks.
 
 ---
 
 ## 📚 Resources
 
-* [Terraform Official Docs](https://developer.hashicorp.com/terraform/docs)
-* [Terraform Tutorials](https://developer.hashicorp.com/terraform/tutorials)
-* [Terraform Registry (Modules)](https://registry.terraform.io/)
+- [Terraform Official Docs](https://developer.hashicorp.com/terraform/docs)
+- [Terraform Tutorials](https://developer.hashicorp.com/terraform/tutorials)
+- [Terraform Registry (Modules)](https://registry.terraform.io/)
 
 ---
-
